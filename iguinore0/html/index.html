@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tegs do HTML</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+        }
+        pre{
+           white-space: pre-wrap; 
+        }
+    </style>
+</head>
+<body>
+    <pre>
+# 🧱 Estrutura
+&lt;html&gt; → define o documento → resultado: página inteira renderizada
+&lt;head&gt; → configurações → resultado: não aparece na página
+&lt;body&gt; → conteúdo → resultado: tudo que o usuário vê
+
+# 📄 Metadados
+&lt;title&gt; → título da aba → resultado: nome aparece na aba do navegador
+&lt;meta&gt; → configurações → resultado: ajusta charset, responsividade etc.
+&lt;link&gt; → conecta arquivos → resultado: estilos aplicados (ex: site com design)
+&lt;style&gt; → CSS interno → resultado: página estilizada
+&lt;base&gt; → base de URLs → resultado: links seguem um padrão definido
+
+# 🧩 Estrutura semântica
+&lt;header&gt; → topo → resultado: cabeçalho da página
+&lt;nav&gt; → navegação → resultado: menu de links
+&lt;main&gt; → conteúdo principal → resultado: parte central do site
+&lt;section&gt; → seção → resultado: blocos organizados
+&lt;article&gt; → conteúdo independente → resultado: post/artigo separado
+&lt;aside&gt; → lateral → resultado: barra lateral
+&lt;footer&gt; → rodapé → resultado: parte final com infos
+&lt;h1&gt; a &lt;h6&gt; → títulos → resultado: textos grandes hierárquicos
+
+# 📝 Texto
+&lt;p&gt; → parágrafo → resultado: bloco de texto
+&lt;br&gt; → quebra de linha → resultado: texto pula linha
+&lt;hr&gt; → separador → resultado: linha horizontal
+
+# ✍️ Formatação
+&lt;b&gt; → negrito → resultado: texto em <b>negrito</b>
+&lt;strong&gt; → destaque → resultado: negrito com <strong>importância</strong>
+&lt;i&gt; → itálico → resultado: texto <i>inclinado</i>
+&lt;em&gt; → ênfase → resultado: itálico com <em>significado</em>
+&lt;mark&gt; → destaque → resultado: texto marcado <mark>(amarelo)</mark>
+&lt;small&gt; → menor → resultado: texto <small>pequeno</small>
+&lt;del&gt; → removido → resultado: texto <del>riscado</del>
+&lt;ins&gt; → inserido → resultado: texto <ins>sublinhado</ins>
+&lt;sub&gt; → subscrito → resultado: texto abaixo da linha 2<sub>2</sub>
+&lt;sup&gt; → sobrescrito → resultado: texto acima da linha 2<sup>2</sup>
+
+# 📋 Listas
+&lt;ul&gt; → lista sem ordem → resultado: lista com bolinhas
+&lt;ol&gt; → lista ordenada → resultado: lista numerada
+&lt;li&gt; → item → resultado: item da lista
+&lt;dl&gt; → definição → resultado: lista de termos
+&lt;dt&gt; → termo → resultado: nome do item
+&lt;dd&gt; → descrição → resultado: explicação do item
+
+# 🔗 Links
+&lt;a&gt; → link → resultado: texto clicável que leva para outro lugar
+
+# 🖼️ Mídia
+&lt;img&gt; → imagem → resultado: imagem exibida
+&lt;audio&gt; → áudio → resultado: player de áudio
+&lt;video&gt; → vídeo → resultado: player de vídeo
+&lt;source&gt; → fonte → resultado: mídia carregada corretamente
+&lt;track&gt; → legenda → resultado: legenda no vídeo
+&lt;iframe&gt; → página externa → resultado: site dentro do site
+&lt;embed&gt; → conteúdo externo → resultado: mídia incorporada
+&lt;object&gt; → objeto → resultado: conteúdo externo exibido
+&lt;param&gt; → parâmetro → resultado: configura objeto
+
+# 📊 Tabelas
+&lt;table&gt; → tabela → resultado: estrutura de tabela
+&lt;thead&gt; → cabeçalho → resultado: topo da tabela
+&lt;tbody&gt; → corpo → resultado: conteúdo principal
+&lt;tfoot&gt; → rodapé → resultado: final da tabela
+&lt;tr&gt; → linha → resultado: linha horizontal
+&lt;th&gt; → título → resultado: célula em destaque
+&lt;td&gt; → dado → resultado: célula normal
+&lt;caption&gt; → título → resultado: nome da tabela
+&lt;colgroup&gt; → grupo → resultado: organização de colunas
+&lt;col&gt; → coluna → resultado: coluna estilizada
+
+# 🧾 Formulários
+&lt;form&gt; → formulário → resultado: área de envio de dados
+&lt;input&gt; → entrada → resultado: campo digitável
+&lt;textarea&gt; → texto longo → resultado: caixa grande de texto
+&lt;button&gt; → botão → resultado: botão clicável
+&lt;select&gt; → lista → resultado: menu suspenso
+&lt;option&gt; → opção → resultado: item do menu
+&lt;optgroup&gt; → grupo → resultado: opções agrupadas
+&lt;label&gt; → rótulo → resultado: texto ligado ao campo
+&lt;fieldset&gt; → grupo → resultado: campos agrupados
+&lt;legend&gt; → título → resultado: nome do grupo
+&lt;datalist&gt; → sugestões → resultado: autocomplete
+&lt;output&gt; → resultado → resultado: valor exibido
+&lt;progress&gt; → progresso → resultado: barra de progresso
+&lt;meter&gt; → medição → resultado: indicador de nível
+
+# 🧠 Scripts
+&lt;script&gt; → JavaScript → resultado: comportamento dinâmico
+&lt;noscript&gt; → fallback → resultado: mensagem sem JS
+&lt;template&gt; → modelo → resultado: conteúdo oculto reutilizável
+&lt;slot&gt; → componente → resultado: conteúdo inserido em componente
+
+# 🧱 Containers
+&lt;div&gt; → bloco → resultado: área agrupada
+&lt;span&gt; → inline → resultado: parte pequena estilizada
+
+# 🔤 Semântica extra
+&lt;figure&gt; → mídia → resultado: imagem com contexto
+&lt;figcaption&gt; → legenda → resultado: descrição da mídia
+&lt;details&gt; → expandir → resultado: conteúdo escondido clicável
+&lt;summary&gt; → título → resultado: texto clicável
+&lt;dialog&gt; → janela → resultado: caixa modal
+&lt;time&gt; → data → resultado: data interpretável
+&lt;abbr&gt; → abreviação → resultado: texto com significado
+&lt;cite&gt; → citação → resultado: referência
+&lt;blockquote&gt; → citação longa → resultado: bloco destacado
+&lt;q&gt; → citação curta → resultado: <q>aspas automáticas</q>
+&lt;code&gt; → código → resultado: texto estilo código
+&lt;pre&gt; → pré-formatado → resultado: mantém espaços
+&lt;kbd&gt; → teclado → resultado: tecla destacada
+&lt;samp&gt; → saída → resultado: resposta de sistema
+&lt;var&gt; → variável → resultado: variável destacada
+
+# ⚙️ Gráficos
+&lt;canvas&gt; → desenho → resultado: gráficos via JS
+&lt;svg&gt; → vetor → resultado: gráficos escaláveis
+
+# ⚠️ Obsoletas
+&lt;font&gt; → estilo antigo → resultado: texto estilizado (não recomendado)
+&lt;center&gt; → centralizar → resultado: conteúdo no centro
+&lt;big&gt; → maior → resultado: texto grande
+&lt;strike&gt; → riscado → resultado: texto com linha
+&lt;tt&gt; → monoespaçado → resultado: estilo antigo
+&lt;frame&gt; → layout antigo → resultado: páginas divididas
+&lt;frameset&gt; → layout antigo → resultado: páginas divididas
+&lt;acronym&gt; → abreviação → resultado: substituído por &lt;abbr&gt;
+<pre><code>
+# 🧩 Tags adicionais (faltavam na sua lista)
+
+&lt;address&gt; → contato → resultado: informações de contato (email, endereço, autor)
+&lt;bdi&gt; → isola texto → resultado: texto não mistura direções (útil com idiomas diferentes)
+&lt;bdo&gt; → direção forçada → resultado: texto invertido (direita ↔ esquerda)
+&lt;wbr&gt; → quebra opcional → resultado: quebra de linha só se necessário
+&lt;picture&gt; → imagem responsiva → resultado: imagem muda conforme tela/dispositivo
+&lt;map&gt; → mapa de imagem → resultado: imagem com áreas clicáveis
+&lt;area&gt; → área clicável → resultado: parte da imagem funciona como link
+&lt;data&gt; → dado estruturado → resultado: valor interpretável por máquinas
+&lt;ruby&gt; → anotação → resultado: texto com pronúncia (usado em japonês/chinês)
+&lt;rt&gt; → anotação texto → resultado: pronúncia exibida
+&lt;rp&gt; → fallback ruby → resultado: suporte quando ruby não funciona
+&lt;portal&gt; → navegação avançada → resultado: pré-visualização de outra página (experimental)
+# ⚠️ Muito raras / obsoletas que não estavam
+
+&lt;marquee&gt; → texto em movimento → resultado: texto rolando na tela
+&lt;blink&gt; → piscar texto → resultado: texto piscando (não funciona mais na maioria)
+&lt;nobr&gt; → sem quebra → resultado: impede quebra de linha
+&lt;spacer&gt; → espaço → resultado: adiciona espaço (antigo)
+&lt;dir&gt; → lista antiga → resultado: lista tipo <ul> (obsoleta)
+&lt;applet&gt; → Java antigo → resultado: executava app Java (removido)
+&lt;basefont&gt; → fonte base → resultado: definia fonte padrão (antigo)
+&lt;isindex&gt; → busca antiga → resultado: campo de busca (removido)
+&lt;listing&gt; → código antigo → resultado: texto pré-formatado (substituído por &lt;pre&gt;)
+&lt;xmp&gt; → texto bruto → resultado: mostra HTML sem interpretar (antigo)
+&lt;plaintext&gt; → texto puro → resultado: ignora todas as tags depois
+    </pre>
+</body>
+</html>

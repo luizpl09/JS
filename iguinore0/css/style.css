@@ -1,0 +1,8 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgba(128, 128, 128, 0.666);
+}
+h1#principal{
+    text-align: center;
+}

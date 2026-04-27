@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tratamento de dados</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: gray;
+            display: grid;
+            grid-template-columns: 1fr 97% 1fr;
+        }
+        div{
+            width: 100%;
+            height: 100vh;
+            background-color: white;
+        }
+        h1{
+            text-align: center;
+        }
+        p{
+            padding: 5px;
+        }
+        div#area{
+           grid-column: 2/2;
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        <div>
+            <h1>Aula06</h1>
+            <p>Aprendendo sobre tratamento de dados</p>
+        </div>
+    </div>
+    <script>
+        let nome = window.prompt('qual seu nome?')
+        window.alert('trazer em conhecer vc, ' + nome)
+        window.prompt('vc tem conhecimento em HTML e CSS '+ nome + "?")
+        window.alert(nome + ' ,obrigado por participar ')
+    </script>
+</body>
+</html>

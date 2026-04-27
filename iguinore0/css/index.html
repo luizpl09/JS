@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CSS Completo</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+
+}
+
+/* VISUAL NORMAL */
+pre {
+    /* column-count: 2;
+    column-gap: 1px; */
+    white-space: pre-wrap;
+    font-family: Arial, sans-serif;
+}
+
+/* AJUSTE PARA IMPRESSÃO */
+@media print {
+
+    pre {
+        column-count: 2;
+              /* aumenta o tamanho */;
+    }
+}
+</style>
+</head>
+<body>
+
+<pre>
+🎨 CSS COMPLETO — FORMATO PROFISSIONAL (INTEGRADO)
+
+📦 1. BOX MODEL
+
+width
+👉 Define a largura do elemento
+Valores:
+
+* auto → o navegador calcula automaticamente
+* px
+* %
+* vw → baseado na largura da tela (1vw = 1% da largura da viewport)
+* fit-content → ajusta exatamente ao tamanho do conteúdo
+* max-content → usa o maior tamanho possível sem quebrar linha
+* min-content → usa o menor tamanho possível, quebrando o conteúdo
+
+height
+👉 Define a altura do elemento
+Valores:
+
+* auto → altura baseada no conteúdo
+* px
+* %
+* vh → baseado na altura da tela (1vh = 1% da altura da viewport)
+* fit-content → ajusta ao conteúdo
+* max-content → altura máxima possível
+* min-content → altura mínima possível
+
+box-sizing
+👉 Define como o tamanho total é calculado
+Valores:
+
+* content-box → largura/altura não incluem padding e borda
+* border-box → largura/altura incluem padding e borda
+
+📏 2. ESPAÇAMENTO
+
+margin
+👉 Define o espaço externo do elemento
+Valores:
+
+* px
+* %
+* auto → o navegador distribui automaticamente (usado para centralizar elementos)
+
+padding
+👉 Define o espaço interno
+Valores:
+
+* px
+* %
+
+🎨 3. BACKGROUND
+
+background-color
+👉 Define a cor de fundo
+Valores:
+
+* transparent → totalmente transparente
+* cores
+
+background-image
+👉 Define imagem de fundo
+Valores:
+
+* url()
+* none → sem imagem
+
+background-size
+👉 Define o tamanho da imagem
+Valores:
+
+* auto → tamanho original
+* cover → cobre toda área, podendo cortar
+* contain → mostra a imagem inteira sem cortar
+* px
+* %
+
+background-position
+👉 Define posição da imagem
+Valores:
+
+* left → esquerda
+* right → direita
+* top → topo
+* bottom → base
+* center → centro
+* px
+* %
+
+background-repeat
+👉 Define repetição da imagem
+Valores:
+
+* repeat → repete em todas direções
+* no-repeat → não repete
+* repeat-x → repete horizontalmente
+* repeat-y → repete verticalmente
+
+🔤 4. TEXTO
+
+font-size
+👉 Define tamanho da fonte
+Valores:
+
+* px
+* %
+* em → relativo ao tamanho da fonte do elemento pai (pode acumular)
+* rem → relativo ao <html> (mais estável e previsível)
+
+font-weight
+👉 Define espessura da fonte
+Valores:
+
+* normal → peso padrão
+* bold → negrito
+* lighter → mais fino que o padrão
+* bolder → mais grosso que o padrão
+* 100–900 → controle numérico da espessura
+
+text-align
+👉 Define alinhamento do texto
+Valores:
+
+* left → esquerda
+* right → direita
+* center → centro
+* justify → distribui o texto uniformemente
+* start → início do texto dependendo do idioma
+* end → final do texto dependendo do idioma
+
+text-decoration
+👉 Define decoração do texto
+Valores:
+
+* none → sem decoração
+* underline → linha abaixo
+* overline → linha acima
+* line-through → linha no meio
+
+text-transform
+👉 Define transformação do texto
+Valores:
+
+* uppercase → tudo maiúsculo
+* lowercase → tudo minúsculo
+* capitalize → primeira letra maiúscula
+* none → sem alteração
+
+line-height
+👉 Define altura da linha
+Valores:
+
+* px
+* %
+* número → multiplica o tamanho da fonte
+
+letter-spacing
+👉 Define espaço entre letras
+Valores:
+
+* px
+* normal → padrão
+
+white-space
+👉 Controla como espaços e quebras de linha são tratados no texto
+Valores:
+
+* normal → comportamento padrão (ignora múltiplos espaços)
+* nowrap → impede quebra de linha
+* pre → mantém espaços e quebras exatamente como no código
+* pre-wrap → mantém espaços e permite quebra de linha automática
+* pre-line → mantém quebras de linha, mas não espaços extras
+
+
+📦 5. BORDER
+
+border
+👉 Define borda completa
+Valores:
+
+* px
+* solid → linha contínua
+* dashed → linha tracejada
+* dotted → linha pontilhada
+* double → linha dupla
+* none → remove a borda
+* cor
+
+border-radius
+👉 Define arredondamento
+Valores:
+
+* px
+* %
+
+📦 6. DISPLAY
+
+display
+👉 Define como o elemento se comporta no layout
+Valores:
+
+* block → ocupa linha inteira
+* inline → fica na mesma linha
+* inline-block → mistura inline com controle de tamanho
+* none → remove completamente do layout
+* flex → ativa layout flexível
+* grid → ativa layout em grade
+* inline-flex → flex sem quebrar linha
+* inline-grid → grid sem quebrar linha
+
+visibility
+👉 Define visibilidade
+Valores:
+
+* visible → visível
+* hidden → invisível mas ocupa espaço
+* collapse → remove em tabelas
+
+opacity
+👉 Define transparência
+Valores:
+
+* 0 → invisível
+* 1 → totalmente visível
+* valores entre → transparência parcial
+
+overflow
+👉 Controla conteúdo extra
+Valores:
+
+* visible → mostra tudo
+* hidden → corta conteúdo
+* scroll → sempre mostra barra
+* auto → barra automática
+
+📍 7. POSITION
+
+position
+👉 Define o tipo de posicionamento
+Valores:
+
+* static → padrão do fluxo normal
+* relative → relativo à posição original
+* absolute → relativo ao pai com posição
+* fixed → fixo na tela
+* sticky → fixa ao rolar
+
+top / left / right / bottom
+👉 Define deslocamento
+Valores:
+
+* px
+* %
+* auto → posição automática
+
+z-index
+👉 Define camada
+Valores:
+
+* número → quanto maior, mais na frente
+
+🔄 8. FLEXBOX
+
+flex-direction
+👉 Define direção dos itens
+Valores:
+
+* row → horizontal
+* column → vertical
+* row-reverse → invertido horizontal
+* column-reverse → invertido vertical
+
+justify-content
+👉 Alinhamento no eixo principal
+Valores:
+
+* flex-start → início
+* flex-end → fim
+* center → centro
+* space-between → espaço entre
+* space-around → espaço ao redor
+* space-evenly → espaço igual
+
+align-items
+👉 Alinhamento no eixo cruzado
+Valores:
+
+* flex-start → topo
+* flex-end → base
+* center → centro
+* stretch → estica elementos
+* baseline → alinha pela base do texto
+
+flex-wrap
+👉 Define quebra de linha
+Valores:
+
+* nowrap → não quebra
+* wrap → quebra
+* wrap-reverse → quebra invertida
+
+🔲 9. GRID (COMPLETO)
+
+grid-template-columns
+👉 Define colunas do grid
+Valores:
+
+* px
+* %
+* fr → fração do espaço disponível
+* auto → automático
+* repeat() → repete padrão
+
+grid-template-rows
+👉 Define linhas do grid
+Valores:
+
+* px
+* %
+* fr → fração do espaço disponível
+* auto → automático
+* repeat() → repete padrão
+
+grid-column
+👉 Define em quais colunas o elemento vai ocupar
+Valores:
+
+* número → linha inicial/final
+* span → ocupa várias colunas
+
+grid-row
+👉 Define em quais linhas o elemento vai ocupar
+Valores:
+
+* número → linha inicial/final
+* span → ocupa várias linhas
+
+grid-area
+👉 Define área do grid ou nome da área
+Valores:
+
+* nome → usado com grid-template-areas
+* número → posição no grid
+
+grid-template-areas
+👉 Define layout usando nomes
+Valores:
+
+* "nome nome" → estrutura visual do grid
+
+gap
+👉 Espaçamento entre elementos do grid
+Valores:
+
+* px
+* %
+
+grid-auto-rows
+👉 Define altura automática das linhas criadas
+Valores:
+
+* px
+* %
+* auto → automático
+
+grid-auto-columns
+👉 Define largura automática das colunas criadas
+Valores:
+
+* px
+* %
+* auto → automático
+
+grid-auto-flow
+👉 Define como os itens são inseridos automaticamente
+Valores:
+
+* row → preenche por linha
+* column → preenche por coluna
+* dense → tenta preencher espaços vazios
+
+⚡ 10. TRANSFORM
+
+transform
+👉 Aplica transformação visual
+Valores:
+
+* translate → move o elemento
+* scale → aumenta ou diminui
+* rotate → gira
+* skew → inclina
+* matrix → transformação avançada combinada
+
+transform-origin
+👉 Define origem da transformação
+Valores:
+
+* center → centro
+* top → topo
+* bottom → base
+* left → esquerda
+* right → direita
+* px
+* %
+
+⚡ 11. TRANSITION
+
+transition-timing-function
+👉 Define velocidade da animação
+Valores:
+
+* ease → começa rápido e termina suave
+* linear → velocidade constante
+* ease-in → começa devagar
+* ease-out → termina devagar
+* ease-in-out → suave no início e fim
+
+🎬 12. ANIMATION
+
+animation-iteration-count
+👉 Define repetição
+Valores:
+
+* número
+* infinite → repete para sempre
+
+animation-direction
+👉 Define direção
+Valores:
+
+* normal → padrão
+* reverse → invertido
+* alternate → vai e volta
+* alternate-reverse → alternado invertido
+
+🖼️ 13. IMAGEM
+
+object-fit
+👉 Define como a imagem se encaixa
+Valores:
+
+* fill → estica
+* contain → imagem inteira visível
+* cover → cobre área
+* none → sem ajuste
+* scale-down → reduz se necessário
+
+🧭 14. INTERAÇÃO
+
+cursor
+👉 Define o tipo do cursor
+Valores:
+
+* pointer → indica clique
+* default → padrão
+* text → seleção de texto
+* move → mover
+* not-allowed → ação proibida
+
+pointer-events
+👉 Controla interação
+Valores:
+
+* auto → comportamento normal
+* none → ignora cliques
+📋 15. LISTAS / TABELAS / FORMS
+
+list-style-type
+👉 Define o tipo de marcador da lista
+Valores:
+
+* disc → bolinha preenchida
+* circle → bolinha vazada
+* square → quadrado
+* decimal → números
+* none → sem marcador
+
+list-style-position
+👉 Define posição do marcador
+Valores:
+
+* inside → dentro do conteúdo
+* outside → fora do conteúdo
+
+table-layout
+👉 Define como a largura das células é calculada
+Valores:
+
+* auto → baseado no conteúdo
+* fixed → largura fixa e mais rápida
+
+border-collapse
+👉 Define comportamento das bordas da tabela
+Valores:
+
+* collapse → une as bordas
+* separate → separa as bordas
+
+caption-side
+👉 Define posição da legenda da tabela
+Valores:
+
+* top → acima da tabela
+* bottom → abaixo da tabela
+
+resize
+👉 Permite redimensionar elementos (ex: textarea)
+Valores:
+
+* none → não permite
+* both → redimensiona em ambos os lados
+* horizontal → só largura
+* vertical → só altura
+
+appearance
+👉 Remove ou altera estilo padrão do navegador
+Valores:
+
+* none → remove estilo padrão
+* auto → padrão do navegador
+
+🧠 16. VARIÁVEIS E FUNÇÕES
+
+:root
+👉 Define variáveis globais do CSS
+Valores:
+
+* --nome: valor → cria variável reutilizável
+
+var()
+👉 Usa uma variável CSS
+Valores:
+
+* var(--nome) → usa variável
+* var(--nome, fallback) → usa valor alternativo se não existir
+
+calc()
+👉 Faz cálculos dinâmicos
+Valores:
+
+* operações matemáticas (+ - * /)
+
+min()
+👉 Usa o menor valor entre opções
+
+max()
+👉 Usa o maior valor entre opções
+
+clamp()
+👉 Define valor mínimo, ideal e máximo
+
+linear-gradient()
+👉 Cria gradiente linear
+Valores:
+
+* direção + cores
+
+radial-gradient()
+👉 Cria gradiente circular
+
+rgba()
+👉 Define cor com transparência (RGB + alfa)
+
+hsla()
+👉 Define cor com transparência usando HSL
+
+📰 17. MULTI-COLUNAS
+
+column-count
+👉 Define o número de colunas em que o conteúdo será dividido
+Valores:
+
+* número → quantidade de colunas
+
+column-gap
+👉 Define o espaço entre as colunas
+Valores:
+
+* px
+* %
+
+column-rule
+👉 Define uma linha entre as colunas (tipo borda)
+Valores:
+
+* px
+* solid → linha contínua
+* dashed → linha tracejada
+* dotted → linha pontilhada
+* cor
+
+column-width
+👉 Define a largura ideal de cada coluna
+Valores:
+
+* px
+* auto → largura automática
+🧪 18. PSEUDO-CLASSES
+
+:hover
+👉 Ativa quando o mouse passa sobre o elemento
+
+:active
+👉 Ativa enquanto o elemento está sendo clicado
+
+:focus
+👉 Ativa quando o elemento está focado (ex: input selecionado)
+
+:focus-visible
+👉 Ativa quando o foco é visível (ex: navegação por teclado)
+
+:focus-within
+👉 Ativa quando algum elemento filho está em foco
+
+:visited
+👉 Seleciona links que já foram visitados
+
+:link
+👉 Seleciona links que ainda não foram visitados
+
+:first-child
+👉 Seleciona o primeiro filho de um elemento pai
+
+:last-child
+👉 Seleciona o último filho de um elemento pai
+
+:only-child
+👉 Seleciona o elemento se ele for o único filho do pai
+
+:first-of-type
+👉 Seleciona o primeiro elemento de um tipo específico
+
+:last-of-type
+👉 Seleciona o último elemento de um tipo específico
+
+:only-of-type
+👉 Seleciona o elemento se ele for o único do seu tipo
+
+:nth-child()
+👉 Seleciona elementos pela posição dentro do pai
+Valores:
+
+* número → posição exata
+* even → posições pares
+* odd → posições ímpares
+
+:nth-of-type()
+👉 Seleciona elementos do mesmo tipo pela posição
+
+:not()
+👉 Seleciona elementos que NÃO correspondem ao seletor informado
+
+:checked
+👉 Seleciona elementos marcados (checkbox ou radio)
+
+:disabled
+👉 Seleciona elementos desativados
+
+:enabled
+👉 Seleciona elementos habilitados
+
+:required
+👉 Seleciona campos obrigatórios
+
+:optional
+👉 Seleciona campos que NÃO são obrigatórios
+
+:valid
+👉 Seleciona campos com valor válido
+
+:invalid
+👉 Seleciona campos com valor inválido
+
+:empty
+👉 Seleciona elementos que não possuem conteúdo
+
+:root
+👉 Seleciona o elemento raiz do documento (html)
+
+</pre>
+
+</body>
+</html>

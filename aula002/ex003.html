@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tratamento de dados</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: gray;
+            display: grid;
+            grid-template-columns: 1fr 97% 1fr;
+        }
+        div{
+            width: 100%;
+            height: 100vh;
+            background-color: white;
+        }
+        h1{
+            text-align: center;
+        }
+        p{
+            padding: 5px;
+        }
+        div#area{
+           grid-column: 2/2;
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        <div>
+            <h1>Aula06</h1>
+            <p>Aprendendo sobre tratamento de dados</p>
+        </div>
+    </div>
+    <script>
+        let n1 = Number.parseInt(window.prompt('digite um numero: '))
+        let n2 = parseInt(window.prompt('digite outro nuemero: '))
+        let r = n1 + n2
+        window.alert('resultado final da soma é ' + String(r))
+        //posso tbm só usar numebr só numeber pq ai o js decide se o resultado vai ser só numero inteiro ou n
+        //por enquato se eu fizer 5.5 + 2 ele vai falar que e 7
+        //o parceFloat e para numeros n inteiros
+        //alem de conveter para numero tem como converte para texto quaso o vc queria colocar um texto dentro da propiedade number e so usar o String(oq eu quero converte) ou oq eu quero converte.toString()
+    </script>
+</body>
+</html>
